@@ -109,6 +109,7 @@ The input format is based on headers and data, and may look like this:
 
 Comments are preceded by `#`. The square brackets indicate how many lines the data body should consist off.
 
+This program is very memory intensive. If you run out of memory, the program will stop, typically when reading a variable. In this case you have to request more memory from the `PPI`, or you have to slice the data more (`NUMBER OF DATA SLICES [1]VFL`).
 
 # Local installation
 
